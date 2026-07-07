@@ -1,0 +1,26 @@
+.venv/
+_pycache_/
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.so
+*.dylib
+*.egg-info/
+dist/
+build/
+*.egg
+*.log
+*.bak
+*.swp
+*.swo
+__pycache__/*
+__pycache__
+
+# testing
+tests/__pycache__/
+tests/*.pyc
+tests/*.pyo
+tests/*.pyd
+tests/__pycache__/*
+tests/__pycache__

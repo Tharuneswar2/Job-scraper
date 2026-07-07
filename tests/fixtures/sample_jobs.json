@@ -1,0 +1,38 @@
+[
+  {
+    "Shortlist_job_title": "Frontend Developer",
+    "title": "React Developer",
+    "company": "Alpha Tech",
+    "location": "Bengaluru",
+    "experience": "2 years",
+    "skills": ["react", "javascript", "css"],
+    "posted": "1 day ago",
+    "TimeOfScrape": "2026-05-07 09:30:00",
+    "link": "https://jobs.example.com/react-1",
+    "source": "LinkedIn"
+  },
+  {
+    "Shortlist_job_title": "Frontend Developer",
+    "title": "React Developer",
+    "company": "Alpha Tech",
+    "location": "Bengaluru",
+    "experience": "2 years",
+    "skills": ["react", "javascript", "css"],
+    "posted": "1 day ago",
+    "TimeOfScrape": "2026-05-07 09:31:00",
+    "link": "https://jobs.example.com/react-1?utm=tracking",
+    "source": "Indeed"
+  },
+  {
+    "Shortlist_job_title": "Frontend Developer",
+    "title": "",
+    "company": "Unknown",
+    "location": "Remote",
+    "experience": "Not found",
+    "skills": [],
+    "posted": "Not found",
+    "TimeOfScrape": "2026-05-07 09:32:00",
+    "link": "javascript:void(0);",
+    "source": ""
+  }
+]
